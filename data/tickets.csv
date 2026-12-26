@@ -1,0 +1,8 @@
+ticket_id,categoria,cliente_hash,criado_em,resolvido_em,sla_horas,status
+T-1001,conexao_rede,USR_01,2026-12-01T08:00:00,2026-12-01T10:30:00,4,resolvido
+T-1002,conexao_rede,USR_01,2026-12-02T09:15:00,2026-12-02T14:00:00,4,resolvido
+T-1003,autenticacao_sso,USR_02,2026-12-03T11:00:00,2026-12-03T12:15:00,2,resolvido
+T-1004,conexao_rede,USR_01,2026-12-04T07:40:00,2026-12-04T13:10:00,4,resolvido
+T-1005,sincronizacao_fila,USR_03,2026-12-05T15:00:00,,8,aberto
+T-1006,autenticacao_sso,USR_04,2026-12-06T10:20:00,2026-12-06T11:00:00,2,resolvido
+T-1007,conexao_rede,USR_05,2026-12-07T16:30:00,2026-12-07T19:00:00,4,resolvido
